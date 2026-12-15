@@ -6,27 +6,27 @@ Estudio QA Engineering en TripleTen y vengo del mundo de las finanzas y el comer
 
 🔎 **Busco mi primera oportunidad como QA Engineer / QA Tester.**
 
-## Qué aporto
+## Proyectos de QA
 
-- **Pruebas de aplicaciones web:** práctica por sprints sobre Urban Routes, una aplicación para planear rutas, con revisión de un tutor.
-- **Coordinación y evaluación:** coordino y evalúo a un equipo de estudiantes de programación que desarrolla y prueba módulos de un sistema de historia clínica.
-- **Visión de negocio:** mi experiencia en finanzas me ayuda a reconocer qué errores le cuestan más al usuario y a la empresa.
-
-## Proyectos
-
-| Proyecto | Qué hago | Temas |
+| Proyecto | Qué hice | Técnicas y herramientas |
 |---|---|---|
-| Urban Routes *(publicación en preparación)* | Pruebas del formulario para agregar un método de pago | QA, pruebas web |
-| Sistema de historia clínica *(privado)* | Mejora del código y coordinación del equipo que desarrolla y prueba los módulos | Salud, trabajo en equipo |
-| [Clínica Rejuvenezk](https://github.com/Manjm1012/Clinica-Rejuvenezk) | Desarrollo de una plantilla web para clínicas estéticas | Laravel, Filament, MySQL, Tailwind CSS |
+| [Urban Routes](https://github.com/Manjm1012/urban-routes-qa) | 20 casos de prueba de un formulario de pago y revisión de la interfaz en Chrome y Firefox. Reporté 9 errores. | Clases de equivalencia, valores límite, pruebas de interfaz |
+| Urban Grocers *(publicación en preparación)* | Pruebas de la API de paquetes, entregas y pedidos | Postman, API REST, JSON |
 
-## Herramientas
+## Qué sé hacer
 
-**Desarrollo web (nivel inicial)**
+- **Diseñar pruebas:** casos de prueba, listas de verificación, clases de equivalencia y valores límite.
+- **Reportar errores:** pasos para reproducirlos, resultado esperado y obtenido, prioridad y evidencia.
+- **Probar API:** solicitudes GET, POST y PUT en Postman.
+- **Revisar el navegador:** pestañas Network y Console de Chrome DevTools.
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square)
+
+## Otra experiencia
+
+- **Sistema de historia clínica** *(privado)*: coordino y evalúo a un equipo de estudiantes de programación que desarrolla y prueba los módulos.
+- **[Clínica Rejuvenezk](https://github.com/Manjm1012/Clinica-Rejuvenezk)**: desarrollo una plantilla web para clínicas estéticas con Laravel, Filament, MySQL y Tailwind CSS (nivel inicial).
 
 ## Contacto
 
@@ -34,4 +34,4 @@ Estudio QA Engineering en TripleTen y vengo del mundo de las finanzas y el comer
 
 ---
 
-**In English:** QA Engineer in training at TripleTen, based in Medellín, Colombia, with a background in finance and foreign trade. Looking for my first QA role.
+**In English:** QA Engineer in training at TripleTen, based in Medellín, Colombia, with a background in finance and foreign trade. Hands-on practice in test design, bug reporting and API testing with Postman. Looking for my first QA role.
